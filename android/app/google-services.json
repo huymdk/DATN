@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020764087363",
+    "project_id": "e-learning-app-3ceb8",
+    "storage_bucket": "e-learning-app-3ceb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020764087363:android:10836cb4b6a10b393420f6",
+        "android_client_info": {
+          "package_name": "com.danhuy.eng.e_learning_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwrDWOrSojtAQaUHgMWQakOZ6upwGmv4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

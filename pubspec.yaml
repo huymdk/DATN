@@ -1,0 +1,51 @@
+name: e_learning_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # === THƯ VIỆN FIREBASE ===
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+
+  # === XÁC THỰC & TIỆN ÍCH ===
+  google_sign_in: ^6.2.1
+  image_picker: ^1.0.4
+
+  # === TÍNH NĂNG HỌC TẬP ===
+  http: ^1.1.0
+  flutter_tts: ^3.8.3
+  audioplayers: ^5.2.1
+  translator: ^1.0.0
+
+  # === GIAO DIỆN & HIỆU ỨNG ===
+  flutter_staggered_animations: ^1.1.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

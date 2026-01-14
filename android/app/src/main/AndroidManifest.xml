@@ -1,0 +1,49 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- =================== QUYỀN TRUY CẬP MỚI =================== -->
+    <!-- Cần thiết để kết nối internet (gọi API, Firebase...) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Cần thiết cho image_picker để đọc ảnh từ thư viện -->
+    <!-- Trên Android 10 (API 29) trở lên, quyền này không cần thiết nếu chỉ đọc -->
+    <!-- nhưng thêm vào sẽ đảm bảo tương thích với các phiên bản cũ hơn. -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <!-- ========================================================== -->
+
+    <application
+        android:label="e_learning_app"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/NormalTheme"/>
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+
+    <!-- Queries -->
+    <!-- Phần này để cho các package như flutter_tts hoạt động đúng -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+</manifest>
